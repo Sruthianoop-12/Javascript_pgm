@@ -1,4 +1,4 @@
-//scope: variable where all can call
+//scope: we decide where all we can call a  variable in the code 
 //global scope,function scope,block scope
 
 //global declare outside and inside function 
@@ -30,7 +30,6 @@ console.log(age);
 
     if(true)
     {
-
         let namee="sruthi";
         let age=33;
         let city="kochi";

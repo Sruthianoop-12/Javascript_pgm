@@ -1,18 +1,15 @@
-/*let numbers1=[10,40,20,30,60];
+let numbers1=[10,40,20,30,60];
 console.log("first element", numbers1[0]);
 console.log("last element", numbers1[numbers1.length-1]);
 
 
 let marks=[30,78,45,87,60];
-
 marks[2]=100;
 console.log(marks);
 
 
 let fruits = ["mango","apple","orange"];
-
 for (let index in fruits){
-
 console.log(index);
 }
 
@@ -39,7 +36,7 @@ let frutis=["mango","apple","banana"];
 for (let fruit of frutis){
 
     console.log(fruit);
-}*/
+}
 
 let numbers = [10,15,17,21,26,30];
 

@@ -10,6 +10,5 @@ else
     console.log("c is latgest");
 }
 
-
  largestnumber(1,5,10);
 

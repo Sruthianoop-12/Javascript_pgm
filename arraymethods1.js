@@ -23,6 +23,10 @@ let fruits4 =["mango","orange","greeps","banana"];
 fruits4.splice(1,2);
 console.log(fruits4);
 
+let fruitsd= ["mango", "orange", "grapes", "banana"];
+// Replace 2 items at index 1 with "kiwi" and "apple"
+fruitsd.splice(1, 2, "kiwi", "apple");
+console.log(fruitsd);
 //
 
 let fruits5 =["mango","orange","greeps","banana"];
